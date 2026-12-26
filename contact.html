@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact / Order — Always Keep Rising</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f4f7f6; color: #222; }
+    header { background: #1a3c5e; color: white; padding: 20px; text-align: center; }
+    nav { background: #0f263d; padding: 12px; text-align: center; }
+    nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; }
+    .container { max-width: 900px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; }
+    .qr-box { text-align: center; border: 1px dashed #1a3c5e; padding: 18px; border-radius: 8px; margin: 16px 0; background: #f8fafc; }
+    .qr-box img { max-width: 240px; width: 100%; height: auto; border-radius: 6px; }
+    .upi-row { display: flex; justify-content: center; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: 10px; }
+    .copy-btn { background: #1a3c5e; color: #fff; border: none; padding: 7px 14px; border-radius: 5px; cursor: pointer; font-weight: bold; }
+    .btn { display: inline-block; background: #25d366; color: white; padding: 12px 22px; text-decoration: none; border-radius: 5px; font-weight: bold; margin-top: 10px; }
+    .note { font-size: 13px; color: #475569; margin-top: 12px; }
+    footer { text-align: center; padding: 15px; font-size: 14px; color: #666; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Contact / Book Order</h1>
+    <p>Always Keep Rising — ARUN KUMAR RANA</p>
+  </header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="contact.html">Contact / Order</a>
+  </nav>
+  <div class="container">
+    <h2>Order &amp; Payment Kaise Karein?</h2>
+    <ol>
+      <li>नीचे दिए QR कोड को स्कैन करें या UPI ID कॉपी करके GPay से <strong>₹35</strong> भेजें।</li>
+      <li>पेमेंट का स्क्रीनशॉट और बुक का नाम WhatsApp (<strong>8351926493</strong>) पर भेजें।</li>
+      <li>कन्फ़र्म होने के बाद (आमतौर पर 15–30 मिनट में) आपको PDF मिल जाएगी।</li>
+    </ol>
+    <div class="qr-box">
+      <p><strong>GPay / UPI QR Scanner</strong></p>
+      <img src="./qr.png" alt="UPI QR Code">
+      <div class="upi-row">
+        <span>UPI ID: <strong id="contactUpi">ranaarunsingh04@okaxis</strong></span>
+        <button type="button" class="copy-btn" onclick="copyContactUPI()">Copy UPI ID</button>
+      </div>
+      <p class="note">खाता नाम: ranaarun Singh 015 (अरुण कुमार राणा — Always Keep Rising)</p>
+    </div>
+    <p><strong>Author:</strong> ARUN KUMAR RANA</p>
+    <p><strong>WhatsApp / Phone:</strong> 8351926493</p>
+    <a href="https://wa.me/918351926493?text=Namaste%20Arun%20ji%2C%20maine%20book%20ke%20liye%20payment%20kar%20diya%20hai%2C%20screenshot%20bhej%20raha%20hoon." class="btn" target="_blank" rel="noopener">Payment Screenshot WhatsApp Par Bhejein</a>
+    <p class="note">डिजिटल ई-बुक होने के कारण सफल भुगतान के बाद रिफ़ंड उपलब्ध नहीं है।</p>
+  </div>
+  <footer>
+    <p>&copy; 2026 Always Keep Rising — Arun Kumar Rana.</p>
+  </footer>
+  <script>
+    function copyContactUPI() {
+      const upi = document.getElementById('contactUpi').textContent.trim();
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(upi).then(() => alert('UPI ID कॉपी हो गई: ' + upi));
+      } else {
+        const temp = document.createElement('textarea');
+        temp.value = upi;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+        alert('UPI ID कॉपी हो गई: ' + upi);
+      }
+    }
+  </script>
+</body>
+</html>

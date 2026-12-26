@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Books — Always Keep Rising</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f7f6;
+      color: #222;
+      text-align: center;
+    }
+    header {
+      background: #1a3c5e;
+      color: #fff;
+      padding: 22px 16px;
+    }
+    nav {
+      background: #0f263d;
+      padding: 12px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      display: inline-block;
+    }
+    .container {
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 10px;
+    }
+    .grid {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 18px;
+    }
+    .card {
+      width: 100%;
+      max-width: 680px;
+      border: 1px solid #d7e0e8;
+      padding: 20px;
+      border-radius: 12px;
+      background: #fafcfd;
+    }
+    .book-cover {
+      width: 100%;
+      max-width: 340px;
+      margin: 0 auto 18px auto;
+      padding: 26px 20px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, #0f263d 0%, #1a3c5e 60%, #2563eb 100%);
+      color: #ffffff;
+      border-left: 10px solid #f59e0b;
+      box-shadow: 0 10px 22px rgba(15, 38, 61, 0.22);
+    }
+    .cover-badge {
+      display: inline-block;
+      background: #f59e0b;
+      color: #0f263d;
+      font-size: 11px;
+      font-weight: bold;
+      padding: 4px 10px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    .cover-title {
+      font-size: 22px;
+      font-weight: bold;
+      margin: 14px 0 6px 0;
+      line-height: 1.25;
+    }
+    .cover-sub {
+      font-size: 13px;
+      color: #e2e8f0;
+      margin-bottom: 16px;
+    }
+    .cover-line {
+      height: 2px;
+      width: 60px;
+      background: #f59e0b;
+      margin: 0 auto 14px auto;
+    }
+    .cover-author {
+      font-size: 13px;
+      font-weight: bold;
+      color: #fde68a;
+    }
+    .price {
+      font-size: 26px;
+      font-weight: bold;
+      color: #1a3c5e;
+      margin: 12px 0;
+    }
+    .pay-box {
+      margin: 16px auto;
+      padding: 16px;
+      max-width: 440px;
+      background: #f8fafc;
+      border: 1px dashed #1a3c5e;
+      border-radius: 10px;
+    }
+    .pay-box img {
+      max-width: 190px;
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+      margin: 8px 0;
+    }
+    .upi-row {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+      font-size: 14px;
+    }
+    .copy-btn {
+      background: #1a3c5e;
+      color: #fff;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .btn {
+      display: inline-block;
+      background: #25d366;
+      color: #fff;
+      padding: 12px 22px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      margin-top: 12px;
+    }
+    .note {
+      font-size: 13px;
+      color: #475569;
+      margin-top: 12px;
+      line-height: 1.5;
+    }
+    footer {
+      text-align: center;
+      padding: 18px;
+      font-size: 14px;
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>हमारी किताबें</h1>
+    <p>Always Keep Rising — ARUN KUMAR RANA</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="books.html">Books</a>
+    <a href="contact.html">Contact / Order</a>
+  </nav>
+
+  <div class="container">
+    <h2>Digital Study Guides &amp; E-Books</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="book-cover">
+          <span class="cover-badge">Bilingual Master Edition</span>
+          <div class="cover-title">Complete Trigonometry</div>
+          <div class="cover-sub">Zero to Advance • PYQs &amp; Smart Tricks</div>
+          <div class="cover-line"></div>
+          <div class="cover-author">Always Keep Rising • ARUN KUMAR RANA</div>
+        </div>
+
+        <h3>Complete Trigonometry Book — Zero to Advance (Bilingual)</h3>
+        <p>38 Pages Master Notes + Chapters 1–10 PYQs &amp; Solutions (Starter Edition).</p>
+        <div class="price">₹35</div>
+
+        <div class="pay-box">
+          <strong>Step 1: QR स्कैन करें या UPI ID कॉपी करके ₹35 भेजें</strong>
+          <div>
+            <img src="./qr.png" alt="GPay UPI QR Code">
+          </div>
+          <div class="upi-row">
+            <span>UPI ID: <strong id="upiId">ranaarunsingh04@okaxis</strong></span>
+            <button type="button" class="copy-btn" onclick="copyUPI()">Copy UPI ID</button>
+          </div>
+          <p class="note">खाता नाम: ranaarun Singh 015 (अरुण कुमार राणा — Always Keep Rising)</p>
+        </div>
+
+        <a href="https://wa.me/918351926493?text=Namaste%20Arun%20ji%2C%20maine%20Complete%20Trigonometry%20Book%20ke%20liye%20%E2%82%B935%20payment%20kar%20diya%20hai%2C%20screenshot%20bhej%20raha%20hoon." class="btn" target="_blank" rel="noopener">
+          Step 2: Screenshot WhatsApp करें
+        </a>
+
+        <p class="note">
+          भुगतान के बाद PDF आमतौर पर 15–30 मिनट में WhatsApp पर भेज दी जाती है। डिजिटल ई-बुक होने के कारण सफल भुगतान के बाद रिफ़ंड नहीं होगा।
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 Always Keep Rising — Arun Kumar Rana.</p>
+  </footer>
+
+  <script>
+    function copyUPI() {
+      const upi = document.getElementById('upiId').textContent.trim();
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(upi).then(() => alert('UPI ID कॉपी हो गई: ' + upi));
+      } else {
+        const temp = document.createElement('textarea');
+        temp.value = upi;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+        alert('UPI ID कॉपी हो गई: ' + upi);
+      }
+    }
+  </script>
+</body>
+</html>
